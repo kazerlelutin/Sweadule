@@ -14,3 +14,6 @@ Native: cargo run -p sweadule. Health: /health. Current code is bootstrap, not a
 - [Agentic architecture](docs/AGENTIC.md), [testing](docs/TESTING.md), [deployment](docs/DEPLOYMENT.md)
 - [Adoption](docs/MIGRATION.md), [agent instructions](AGENTS.md)
 All planned acceptance requirements live in features/. No historical Valhalla migration: ARRD starts a new season. Quiz intended for independent publisher; no special SDK privileges. License choices approved, legal texts/notices still to install. Exact protocols/crypto/grammar/plugin ABI require ADRs. Paid services focus on expertise and bespoke work, never mandatory subscriptions to use software.
+
+## Agent handoff
+Start with [STATUS.md](STATUS.md), [task queue](TASKS/README.md), [proposed intermodule contracts](contracts/README.md) and [implementation skill](skills/implement-task/SKILL.md). First task SW-001.01; parallel work only after dependency gates.
