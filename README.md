@@ -50,3 +50,14 @@ Existing README describes Discord auth/roles/notifications, events, progression 
 Add AGENTS.md, architecture decisions, module contracts, schemas, fixtures and acceptance tests. Each feature defines permissions, events, actions, cache dependencies, migration, documentation, tests. Use cargo fmt, clippy, unit/integration tests and browser accessibility/E2E checks. Agents use scoped tokens; draft/preview before publication or destructive changes. No AI required for normal use.
 
 Status: initial design, not implemented. License, exact SWEAT grammar, plugin ABI and distribution signing strategy to be finalized before public release.
+
+## Repository guide
+- [Roadmap](ROADMAP.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [SWEAT format](docs/SWEAT.md)
+- [Testing and living documentation](docs/TESTING.md)
+- [Valhalla migration](docs/MIGRATION.md)
+- [Agent instructions](AGENTS.md)
+
+Bootstrap only: cargo run -p sweadule or docker compose -f compose.dev.yaml up --build for development; docker compose up -d --build for production-style smoke testing. Health endpoint /health. No database or business functionality implemented yet. Planned Gherkin scenarios are not passing tests. Cargo.lock and dependency pinning remain to be established after first verified build.
