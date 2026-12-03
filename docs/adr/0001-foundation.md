@@ -1,0 +1,3 @@
+# ADR 0001 — Embedded document-first decentralized monolith
+Status: accepted direction; library selections provisional.
+Rust, embedded SQLite, local auth, one deployable application, dedicated SWEAT grammar and encrypted portable ATHLETE, typed capabilities, optional plugins and repo-based living documentation. Separate private transactions from portable content. Development and production containers distinct. Federation optional, no central registry or mandatory cloud/AI. PWA offline required. SDK/protocol independent of AGPL core. Exact grammar, wire/security protocol, archive crypto, plugin ABI and signing require separate ADRs. See GOVERNANCE.md and BUSINESS.md.

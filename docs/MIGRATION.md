@@ -1,0 +1,2 @@
+# Adoption, not historical migration
+ARRD will adopt Sweadule at the start of a new sporting season. Historical migration from Valhalla is explicitly out of MVP scope. No MongoDB-specific importer or historical parity requirement. Generic portable imports, athlete profiles, configuration/content packs and onboarding remain mandatory. Valhalla https://github.com/ARRD-roller-derby/valhalla is a reference for event/attendance, quiz, badges, carpool and Discord workflows only. Any future migration is optional bespoke work with consent and separate scope.
