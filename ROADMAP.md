@@ -1,14 +1,17 @@
-# Roadmap
-Status: planned unless marked done with evidence. IDs stable; versions indicative. Each item requires Gherkin acceptance, unit/integration tests, docs and migration where applicable.
-- [ ] SW-001 / 0.1: workspace, executable, embedded web, local auth, SQLite, dev/prod Docker, CI, health, installation guide.
-- [ ] SW-002 / 0.2: typed action registry, permissions, event outbox, revision cache, SWEAT grammar/parser/validation, CLI, MCP contract.
-- [ ] SW-003 / 0.3: release pipeline, supervisor, backup, import/export, rollback, admin system UI, CapRover package.
-- [ ] SW-004 / 0.4: members/accounts, teams, events, recurrence, RSVP, actual attendance.
-- [ ] SW-005 / 0.5: exercises, session composition, programs, skills and progression; historical snapshots.
-- [ ] SW-006 / 0.6: plugin SDK, lifecycle, permissions, UI slots, namespaced state, compatible versions and pack imports.
-- [ ] SW-007 / 0.7: Quiz and Podium (badges, Hall of Fame, configurable visibility).
-- [ ] SW-008 / 0.8: Carpool, optional Discord, Rules, notifications, optional weather and MidgARRD compatibility.
-- [ ] SW-009 / 0.9: Valhalla MongoDB export migration, mapping, dry run and parity review with ARRD.
-- [ ] SW-010 / 1.0: stable release, restore rehearsal, accessibility/security review, documentation and support.
-- [ ] SW-011 / later: sandboxed WASM ABI, marketplace, hosting, support, paid packs/extensions.
-License, exact format grammar, signature strategy and plugin ABI need ADRs before stable release. Do not equate public source with a finalized open-source license.
+# Roadmap — approved product scope
+All items planned unless implementation and test evidence exists. Versions indicative; IDs preserved, SW-009 repurposed explicitly from migration to adoption. No historical Valhalla migration required. MVP exit = SW-001 through SW-010 plus SW-012/013/014. Dependency order below, not calendar commitments.
+- [ ] SW-001 Foundation: Rust workspace, embedded UI/auth/SQLite, dev/prod Docker, locked build, CI, bootstrap wizard and CLI. Exit: fresh installation and restart retain data, local login, both containers verified.
+- [ ] SW-002 Kernel: typed action/capability registry, scopes, outbox, cache, SWEAT parser/validator, CLI/API, MCP and skills adapter where supported. Exit: same policy across adapters, cache hit without query, parse/round-trip fixtures.
+- [ ] SW-003 Maintenance: signed releases, GHCR/CapRover, supervisor, encrypted backup/import/export, rollback, scheduler and diagnostics. Exit: failure-injection restore rehearsal.
+- [ ] SW-004 Club and events: memberships/seasons, delegation, configurable collections, event types, recurrence/effective dates, quotas, eligibility hooks, RSVP/attendance, public projections. Exit: complete club event lifecycle.
+- [ ] SW-005 Pedagogy: exercise/series/session/cycle, media, contribution/versioning, timer, actual/feedback, skills/campaigns/eligibility. Exit: coach prepares, runs and evaluates session.
+- [ ] SW-006 Extensions and packages: public SDK, independent extension install, source management, dependencies, grants, UI slots/identity, config export and starter packs. Exit: independent extension uses documented SDK without core changes.
+- [ ] SW-012 Federation and ATHLETE: isolated peer instances, optional public discovery/independent directories, consented external registration, encrypted portable identity, attestations and standalone profile. Design contracts alongside SW-002/004; implement before MVP exit. Exit: two instances plus standalone profile exchange selected fields without central account.
+- [ ] SW-013 Offline PWA: preload, terrain mode, local queue/reconciliation, permission checks, conflict resolution, personal dashboard. Start alongside SW-004/005; exit: airplane-mode session/attendance/evaluation then safe sync.
+- [ ] SW-014 Communication: internal notifications, announcements/comments, scheduler/outbox, SMTP/PWA/webhooks, optional Discord. Exit: external failure does not block local operation.
+- [ ] SW-007 Quiz (independent publisher, integration acceptance) and Podium (skills/attendance/participation, badges/points/challenges/rankings). Exit: real independent package integration and correction/idempotency tests.
+- [ ] SW-008 Carpool, Rules, optional Discord, QR check-in. Exit: event-linked transport and cost split, private locations, quota concurrency; rules import/reference. Training Insights advanced recommendations optional extension; not blocking core training.
+- [ ] SW-009 Adoption: ARRD starts at new sporting season; starter pack, onboarding and real-world trial; no historical Valhalla migration. Generic imports remain.
+- [ ] SW-010 Stable MVP: security/privacy/accessibility, docs embedded, release/install/restore verification, no mandatory external service, feature parity for agreed new-season workflows.
+- [ ] SW-011 Post-MVP: tactical editor static then animated, LSP/Tree-sitter, advanced Training Insights, optional agent runtime, advanced WASM if not selected earlier, marketplace, optional connectors/hosting/services.
+See docs/PRODUCT.md, FEDERATION.md, EXTENSIONS.md, OFFLINE.md, AGENTIC.md and features/ for acceptance. Open decisions: exact wire protocol/crypto/container, grammar, plugin ABI, dependency resolver and signatures; ADR and fixtures before implementation. Quiz external delivery is a dependency, not a confirmed commitment.
