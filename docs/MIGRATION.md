@@ -1,0 +1,2 @@
+# Valhalla migration
+Source https://github.com/ARRD-roller-derby/valhalla. Existing areas: events/attendance, members, addresses, questions/rules, badges/Hall of Fame, Discord identity/roles, MidgARRD carpool APIs, weather. Audit actual MongoDB schemas and API behavior before implementation. Import authorized local export with explicit mappings, dry-run counts/conflicts, stable source ID mapping, no tokens or sessions, media verification and reversible staging. Preserve source untouched. Validate parity with club before switch; document gaps. No real data in public repo.
